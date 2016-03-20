@@ -5,3 +5,33 @@ General documentation:
 http://mocobeta.github.io/janome/en/ (English)
 
 http://mocobeta.github.io/janome/ (Japanese)
+
+For contributors: 
+
+Steps to contribute
+
+1. Checkout janome repository
+
+```
+$ git clone https://github.com/mocobeta/janome.git
+```
+
+2. Build the built-in dictionary
+
+Please download mecab-ipadic from here, and extract to janome/ipadic directory from here.
+http://sourceforge.net/projects/mecab/files/mecab-ipadic/2.7.0-20070801/
+
+```
+$ cd janome/ipadic
+$ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
+$ ./build.sh mecab-ipadic-2.7.0-20070801
+$ ls 
+```
+
+3. Run tests
+
+```
+$ cd ..  // change directory to janome root
+$ unzip ipadic/sysdic.zip  // extract the built-in dictionary
+$ python -m unittest discover tests/
+```
