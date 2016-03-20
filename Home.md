@@ -12,9 +12,9 @@ Steps to contribute
 
 1. Checkout janome repository
 
-```
-$ git clone https://github.com/mocobeta/janome.git
-```
+  ```
+  $ git clone https://github.com/mocobeta/janome.git
+  ```
 
 2. Build the built-in dictionary
 
