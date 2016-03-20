@@ -1,12 +1,12 @@
 Welcome to the janome wiki!
 
-General documentation: 
+## General documentation: 
 
 http://mocobeta.github.io/janome/en/ (English)
 
 http://mocobeta.github.io/janome/ (Japanese)
 
-For contributors: 
+## For contributors: 
 
 Steps to contribute
 
@@ -18,20 +18,20 @@ Steps to contribute
 
 2. Build the built-in dictionary
 
-Please download mecab-ipadic from here, and extract to janome/ipadic directory from here.
-http://sourceforge.net/projects/mecab/files/mecab-ipadic/2.7.0-20070801/
+  Please download mecab-ipadic from here, and extract to janome/ipadic directory from here.
+  http://sourceforge.net/projects/mecab/files/mecab-ipadic/2.7.0-20070801/
 
-```
-$ cd janome/ipadic
-$ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
-$ ./build.sh mecab-ipadic-2.7.0-20070801
-$ ls 
-```
+  ```
+  $ cd janome/ipadic
+  $ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
+  $ ./build.sh mecab-ipadic-2.7.0-20070801
+  $ ls sysdic.zip 
+  ```
 
 3. Run tests
 
-```
-$ cd ..  // change directory to janome root
-$ unzip ipadic/sysdic.zip  // extract the built-in dictionary
-$ python -m unittest discover tests/
-```
+  ```
+  $ cd ..  // change directory to janome root
+  $ unzip ipadic/sysdic.zip  // extract the built-in dictionary
+  $ python -m unittest discover tests/
+  ```
