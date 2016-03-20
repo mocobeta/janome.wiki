@@ -20,16 +20,16 @@ Steps to contribute
   $ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
   $ ./build.sh mecab-ipadic-2.7.0-20070801
   $ ls sysdic.zip 
-  ```
-
-3. Run tests
-
-  ```
   $ cd ..  // change directory to janome root
   $ unzip ipadic/sysdic.zip  // extract the built-in dictionary
+  ```
+
+3. Fix codes & run tests
+
+  ```
   $ python -m unittest discover tests/
   ```
 
-4. If all tests are OK, make a pull request. Thanks!
+4. If all tests are OK, make a pull request.
 
-If you have any questions, please contact to [@moco_beta](https://twitter.com/moco_beta) . 
+If you have any questions, please contact to [@moco_beta](https://twitter.com/moco_beta) . Thanks!
