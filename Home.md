@@ -19,7 +19,6 @@ Steps to contribute
   $ cd janome/ipadic
   $ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
   $ ./build.sh mecab-ipadic-2.7.0-20070801
-  $ ls sysdic.zip 
   $ cd ..  // change directory to janome root
   $ unzip ipadic/sysdic.zip  // extract the built-in dictionary
   ```
