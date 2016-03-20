@@ -1,4 +1,4 @@
-Welcome to the janome wiki!
+# Welcome to the janome wiki!
 
 ## General documentation: 
 
