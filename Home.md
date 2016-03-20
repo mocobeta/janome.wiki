@@ -8,11 +8,7 @@ http://mocobeta.github.io/janome/ (Japanese)
 
 Steps to contribute
 
-1. Checkout janome repository
-
-  ```
-  $ git clone https://github.com/mocobeta/janome.git
-  ```
+1. Fork janome repository and checkout that.
 
 2. Build the built-in dictionary
 
