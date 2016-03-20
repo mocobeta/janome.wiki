@@ -16,7 +16,7 @@ Steps to contribute
 
 2. Build the built-in dictionary
 
-  Please download mecab-ipadic from here, and extract to janome/ipadic directory from here.
+  Download mecab-ipadic from here, and extract to janome/ipadic directory.
   http://sourceforge.net/projects/mecab/files/mecab-ipadic/2.7.0-20070801/
 
   ```
@@ -33,3 +33,7 @@ Steps to contribute
   $ unzip ipadic/sysdic.zip  // extract the built-in dictionary
   $ python -m unittest discover tests/
   ```
+
+4. If all tests are OK, make a pull request. Thanks!
+
+If you have any questions, please contact to [@moco_beta](https://twitter.com/moco_beta) . 
