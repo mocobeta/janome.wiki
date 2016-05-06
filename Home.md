@@ -19,14 +19,14 @@ Steps to contribute
   $ cd janome/ipadic
   $ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
   $ ./build.sh mecab-ipadic-2.7.0-20070801
+  $ unzip sysdic.zip -d ..    // extract the built-in dictionary to janome root
   $ ./validate.sh mecab-ipadic-2.7.0-20070801
-  $ cd ..  // change directory to janome root
-  $ unzip ipadic/sysdic.zip  // extract the built-in dictionary to janome root
   ```
 
 3. Fix codes & run tests
 
   ```
+  $ cd janome  // change directory to janome root
   $ python -m unittest discover tests/
   ```
 
