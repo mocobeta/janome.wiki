@@ -2,13 +2,11 @@
 
 WIP.
 
-## Reuirements
+## インストール要件
 
 必要なソフトウェアは [mecab-ipadic-neologd](https://github.com/neologd/mecab-ipadic-neologd) の要件を参照してください。おそらく mecab 本体は不要なはず...。
 
-
 ## ビルド手順
-
 
 ① mecab-ipadic-neologd を clone し，NEologd 辞書を構築します。（インストールは不要です。）
 
@@ -32,9 +30,25 @@ $ libexec/make-mecab-ipadic-neologd.sh
 $ git clone git@github.com:mocobeta/janome.git
 $ cd janome
 $ cd janome/ipadic
-$ ./build.sh ~/repo-gh/mecab-ipadic-neologd/build/mecab-ipadic-2.7.0-20070801-neologd-20170717 utf8
+$ ./build.sh <path-to-mecab-ipadic-neologd>/build/mecab-ipadic-2.7.0-20070801-neologd-<YYYYMMDD> utf8
 ```
 
 ③ janome のモジュールを作成します。
 
+PyPI 公開の janome と区別するため，setup.py のモジュール名を変更しておくことをおすすめします。
 
+(例)
+
+```
+$ cd ..
+$ vi setup.py
+...
+setup(
+    name='Janome-neologd-<neologd-version>',  # name を変更
+    version=version,
+...
+```
+
+```
+$ 
+```
