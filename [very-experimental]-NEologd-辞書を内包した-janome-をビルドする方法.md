@@ -24,7 +24,7 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 
 ## ビルド手順
 
-① mecab-ipadic-neologd を clone し，NEologd 辞書を make します。インストールの必要はありません。
+① mecab-ipadic-neologd を clone し，NEologd 辞書を make します。
 
 ```
 $ clone git@github.com:neologd/mecab-ipadic-neologd.git
@@ -32,6 +32,7 @@ $ cd mecab-ipadic-neologd
 $ libexec/make-mecab-ipadic-neologd.sh
 ```
 
+インストールの必要はありません。
 実行すると，mecab-ipadic-neologd/build/ 以下に NEologd 辞書が作成されます。
 
 ② janome を clone し，①で作成した NEologd 辞書から janome 内包辞書をビルドします。
@@ -61,7 +62,7 @@ setup(
 ...
 ```
 
-パッケージを作成します。少し（5分程度）時間がかかるので気長にお待ちください。dist/ 以下にパッケージができていれば成功です。 :100: 
+setup スクリプトでパッケージを作成します。少し（5分程度）時間がかかります。 `dist/` 以下にパッケージができれば成功です。 :raised_hands: 
 
 ```
 $ python setup.py sdist
