@@ -9,7 +9,7 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 - ビルドした janome パッケージは 200 MB 程度になります。（2017-07-17 の NEologd でビルドした場合です。NEologd のエントリが増えれば，パッケージサイズは大きくなります。）
 - 解析時は，1 GB ~ メモリを消費します。また， PyPI 公開の janome を使う場合より解析が遅くなります。
 - 解析時は， [mmap](https://docs.python.jp/3/library/mmap.html) を使います。GAE や Heroku など PaaS 環境では動かないかもしれません。
-- ビルドは Python 2 / 3 いずれでも行なえますが，Python 3 でビルドした場合は Python 2 では動きません。Python 2 でビルドした場合は Python 3 でも動作します。
+- ビルドは Python 2 / 3 いずれでも行えますが，Python 3 でビルドしたパッケージは Python 2 では動きません。Python 2 でビルドしたパッケージは Python 3 でも動作します。
 
 ## ビルドに必要な環境
 
