@@ -28,7 +28,7 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 
 ## ビルド手順
 
-① mecab-ipadic-neologd を clone し，NEologd 辞書を make します。
+1. mecab-ipadic-neologd を clone し，NEologd 辞書を make します。
 
 ```
 $ clone git@github.com:neologd/mecab-ipadic-neologd.git
@@ -40,7 +40,7 @@ $ libexec/make-mecab-ipadic-neologd.sh
 
 ※ NEologd インストールの必要はありません。
 
-② janome を clone し，①で作成した NEologd 辞書から janome 内包辞書をビルドします。
+2. janome を clone し，①で作成した NEologd 辞書から janome 内包辞書をビルドします。
 
 デフォルトでは，2 ワーカープロセスを使ってビルドを行います（並列処理できる箇所のみ，マルチプロセスで実行します）。ビルドには 4GB 程度が必要です。ビルドには時間がかかるので，気長にお待ちください。2017-07-17 の NEologd アップデートでは，Core i5-2300 のデスクトップマシンで1時間弱かかりました。
 
@@ -53,7 +53,7 @@ $ cd janome/ipadic
 $ ./build.sh <path-to-mecab-ipadic-neologd-repo>/build/mecab-ipadic-2.7.0-20070801-neologd-<YYYYMMDD> utf8
 ```
 
-### ③ janome のパッケージを作成します。
+3. janome のパッケージを作成します。
 
 PyPI 公開の janome と区別するため，setup.py のモジュール名を変更しておくことをおすすめします。
 
