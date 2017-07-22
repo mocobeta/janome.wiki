@@ -18,11 +18,11 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 ## ビルドに必要な環境
 
 - NEologd 辞書のビルドに必要なソフトウェアについては mecab-ipadic-neologd の要件を参照してください。
-- janome のパッケージングには Python 2.7 または Python 3.3 以上が必要です。 (PyPI 公開の janome と同じ）
+- janome のパッケージングには Python 2.7 または Python 3.3 以上が必要です。
 
 ## ビルドしたパッケージのインストール・動作要件
 
-- Python 2.7 または Python 3.3 以上が必要です。 (PyPI 公開の janome と同じ）
+- Python 2.7 または Python 3.3 以上が必要です。
 - mmap が使える必要があります。
 - インストール・動作には最低，2GB 以上の RAM が必要です。
 
