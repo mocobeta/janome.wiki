@@ -17,7 +17,7 @@ Python 2.7 または Python 3.3 以上が必要です。
 
 ## ビルド手順
 
-### ① mecab-ipadic-neologd を clone し，NEologd 辞書を make します。インストールの必要はありません。
+① mecab-ipadic-neologd を clone し，NEologd 辞書を make します。インストールの必要はありません。
 
 ```
 $ clone git@github.com:neologd/mecab-ipadic-neologd.git
@@ -25,14 +25,13 @@ $ cd mecab-ipadic-neologd
 $ libexec/make-mecab-ipadic-neologd.sh
 ```
 
-実行すると，build/ 以下に NEologd 辞書が作成されます。
+実行すると，mecab-ipadic-neologd/build/ 以下に NEologd 辞書が作成されます。
 
-### ② janome をクローンし，NEologd 辞書から janome 内包辞書をビルドします。
+② janome を clone し，①で作成した NEologd 辞書から janome 内包辞書をビルドします。
 
-デフォルトでは，2 ワーカープロセスを使ってビルドを行います（並列処理できる箇所のみ，マルチプロセスで実行）。ビルドには 4GB 程度が必要です。
-ビルドには時間がかかりますので，気長にお待ちください。2017-07-17 の NEologd アップデートでは，Core i5-2300 のデスクトップマシンで1時間弱かかりました。
+デフォルトでは，2 ワーカープロセスを使ってビルドを行います（並列処理できる箇所のみ，マルチプロセスで実行します）。ビルドには 4GB 程度が必要です。ビルドには時間がかかりますので，気長にお待ちください。2017-07-17 の NEologd アップデートでは，Core i5-2300 のデスクトップマシンで1時間弱かかりました。
 
-マルチコア環境で CPU をフルに使える場合は `ipadic/build.sh` の環境変数 `WORKER_PROCESS=2` の値を空に設定し， `WORKER_PROCESS=` としてください。システムの CPU と同数のワーカープロセスが稼働し，速くビルドが終わります。
+※ マルチコア環境で CPU をフルに使える場合は `ipadic/build.sh` の環境変数 `WORKER_PROCESS=2` の値を空に設定し， `WORKER_PROCESS=` としてください。システムの CPU と同数のワーカープロセスが稼働し，速くビルドが終わります。
 ワーカープロセスごとに約 2GB 程度のメモリを消費するので，メモリ使用量に注意してください！ 4 CPU なら 2 x 4 = 8GB 必要です。
 
 ```
@@ -42,14 +41,12 @@ $ cd janome/ipadic
 $ ./build.sh <path-to-mecab-ipadic-neologd>/build/mecab-ipadic-2.7.0-20070801-neologd-<YYYYMMDD> utf8
 ```
 
-### ③ janome のモジュールを作成します。
+### ③ janome のパッケージを作成します。
 
 PyPI 公開の janome と区別するため，setup.py のモジュール名を変更しておくことをおすすめします。
 
-(例)
-
 ```
-$ cd ..
+$ cd <janome-repo>
 $ vi setup.py
 ...
 setup(
@@ -58,6 +55,23 @@ setup(
 ...
 ```
 
+パッケージを作成します。少し（5分程度）時間がかかるので気長にお待ちください。dist/ 以下にパッケージができていれば成功です。 :100: 
+
 ```
-$ 
+$ python setup.py sdist
+$ ls dist/
+Janome-neologd-20170717-0.3.4.dev1.tar.gz
+```
+
+## インストール
+
+作成したパッケージを pip でインストールします。普通にインストールするとかなり時間がかかってしまうため， `--no-compile` オプションをつけてコンパイルし，インストール後に必要なモジュールのみコンパイルしてください（下記実行例を参照）。
+
+（例）
+
+```
+$ python3.6 -m venv venv36
+$ source venv36/bin/activate
+$ pip install janome/dist/Janome-neologd-20170717-0.3.4.dev1.tar.gz --no-compile
+$ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
 ```
