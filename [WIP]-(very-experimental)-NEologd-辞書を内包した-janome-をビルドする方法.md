@@ -6,7 +6,9 @@ WIP.
 
 必要なソフトウェアは [mecab-ipadic-neologd](https://github.com/neologd/mecab-ipadic-neologd) の要件を参照してください。おそらく mecab 本体は不要なはず...。
 
+
 ## ビルド手順
+
 
 ① mecab-ipadic-neologd を clone し，NEologd 辞書を構築します。（インストールは不要です。）
 
