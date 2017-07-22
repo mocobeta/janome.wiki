@@ -2,7 +2,7 @@
 
 バージョン 0.3.3 で，[mmap サポート](https://github.com/mocobeta/janome/pull/33) と [内包辞書ビルドの並列化](https://github.com/mocobeta/janome/pull/35) を行い，[mecab-ipadic-neologd](https://github.com/neologd/mecab-ipadic-neologd) 辞書を内包した janome を実験的にビルドできるようになりました。
 
-ビルドしたパッケージは，お使いの実行環境に配布して，ふつうの janome 同様に pip でインストールできます。
+ビルドしたパッケージは，実行環境に配布して，ふつうの janome 同様に pip でインストールできます。
 
 NEologd のデータサイズや更新頻度を考慮すると，ビルド済みのパッケージを配布するのは厳しいので，ビルド手順のみ公開します。制限・留意事項を了解のうえ，よければお試しください。
 
