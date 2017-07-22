@@ -79,8 +79,6 @@ Janome-neologd-20170717-0.3.4.dev1.tar.gz
 
 作成したパッケージを pip でインストールします。インストール時にプリコンパイルを実行するとかなり時間がかかってしまうため， `--no-compile` オプションをつけてインストールし，インストール後に，必要なモジュールのコンパイルを行ってください（下記実行例を参照）。
 
-（例）
-
 ```
 $ python3.6 -m venv venv
 $ source venv/bin/activate
@@ -88,7 +86,7 @@ $ pip install <path-to-janome-repo>/dist/Janome-neologd-20170717-0.3.4.dev1.tar.
 $ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
 ```
 
-## 実行
+## 解析実行
 
 ### Tokenizer 初期化
 
