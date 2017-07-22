@@ -1,4 +1,8 @@
+## まえがき
+
 バージョン 0.3.3 で，[mmap サポート](https://github.com/mocobeta/janome/pull/33) と [内包辞書ビルドの並列化](https://github.com/mocobeta/janome/pull/35) を行い，[mecab-ipadic-neologd](https://github.com/neologd/mecab-ipadic-neologd) 辞書を内包した janome を実験的にビルドできるようになりました。
+
+ビルドしたパッケージは，お使いの実行環境に配布して，ふつうの janome 同様に pip でインストールできます。
 
 NEologd のデータサイズや更新頻度を考慮すると，ビルド済みのパッケージを配布するのは厳しいので，ビルド手順のみ公開します。制限・留意事項を了解のうえ，よければお試しください。
 
@@ -84,7 +88,7 @@ $ pip install <path-to-janome-repo>/dist/Janome-neologd-20170717-0.3.4.dev1.tar.
 $ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
 ```
 
-## 解析実行
+## 実行
 
 ### Tokenizer 初期化
 
@@ -179,6 +183,6 @@ Tokenizer 初期化時，`mmap=True` オプションが必須です。このオ�
 。	記号,句点,*,*,*,*,。,。,。
 ```
 
-## 困ったら
+## 何か困ったら
 
-何かあれば， [Gitter room](https://gitter.im/janome-python/ja) または [Twitter](https://twitter.com/moco_beta) で気軽に声をかけてください。すぐに解決できるかはわからないですが，なるべく反応します！
+[Gitter room](https://gitter.im/janome-python/ja) または [Twitter](https://twitter.com/moco_beta) で気軽に声をかけてください。すぐ解決できるかわからないですが，なるべく反応します！
