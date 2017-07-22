@@ -33,7 +33,8 @@ $ libexec/make-mecab-ipadic-neologd.sh
 ```
 
 実行すると，mecab-ipadic-neologd/build/ 以下に NEologd 辞書が作成されます。
-※ インストールの必要はありません。
+
+※ NEologd インストールの必要はありません。
 
 ② janome を clone し，①で作成した NEologd 辞書から janome 内包辞書をビルドします。
 
