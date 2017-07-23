@@ -90,7 +90,7 @@ $ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
 
 ### Tokenizer 初期化
 
-Tokenizer 初期化時，`mmap=True` オプションが必須です。このオプションをつけないと， `LoadingDictionaryError` エラーが発生します。
+Tokenizer 初期化時，`mmap=True` オプションが必須です。このオプションをつけないと， `LoadingDictionaryError` が発生します。
 
 ```
 (venv) $ python
