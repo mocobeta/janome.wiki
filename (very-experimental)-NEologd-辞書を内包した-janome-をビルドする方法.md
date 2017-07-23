@@ -33,10 +33,10 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 ```
 $ git clone git@github.com:neologd/mecab-ipadic-neologd.git
 $ cd mecab-ipadic-neologd
-$ libexec/make-mecab-ipadic-neologd.sh
+$ ./libexec/make-mecab-ipadic-neologd.sh
 ```
 
-実行すると，mecab-ipadic-neologd/build/ 以下に NEologd 辞書が作成されます。
+実行すると， mecab-ipadic-neologd/build/ 以下に NEologd 辞書が作成されます。
 
 ※ NEologd インストールの必要はありません。
 
