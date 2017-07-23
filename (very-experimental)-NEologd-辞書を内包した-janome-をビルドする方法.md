@@ -31,7 +31,7 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 ### ① mecab-ipadic-neologd を clone し，NEologd 辞書を make します。
 
 ```
-$ clone git@github.com:neologd/mecab-ipadic-neologd.git
+$ git clone git@github.com:neologd/mecab-ipadic-neologd.git
 $ cd mecab-ipadic-neologd
 $ libexec/make-mecab-ipadic-neologd.sh
 ```
