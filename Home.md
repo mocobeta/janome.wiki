@@ -32,4 +32,7 @@ Steps to contribute
 
 4. If all tests are OK, make a pull request.
 
-If you have any questions, please contact to [@moco_beta](https://twitter.com/moco_beta) . Thanks!
+If you have any questions, please post comments to Gitter room (below). Thanks!
+
+Japanese room: https://gitter.im/janome-python/ja
+English room: https://gitter.im/janome-python/en
