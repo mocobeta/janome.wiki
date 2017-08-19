@@ -1,6 +1,6 @@
 ## 追記 2017/8/19 
 
-ビルド済みパッケージを [こちら](https://drive.google.com/drive/folders/0BynvpNc_r0kSd2NOLU01TG5MWnc?usp=sharing) で公開しています。
+ビルド済みパッケージを [こちら](https://drive.google.com/drive/folders/0BynvpNc_r0kSd2NOLU01TG5MWnc?usp=sharing) からダウンロードできます。
 更新は不定期です。
 
 ## まえがき
