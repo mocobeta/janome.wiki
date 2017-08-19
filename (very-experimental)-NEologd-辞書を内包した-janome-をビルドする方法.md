@@ -1,3 +1,8 @@
+## 追記 2017/8/19 
+
+ビルド済みパッケージを [こちら](https://drive.google.com/drive/folders/0BynvpNc_r0kSd2NOLU01TG5MWnc?usp=sharing) で公開しています。
+更新は不定期です。
+
 ## まえがき
 
 バージョン 0.3.3 で，[mmap サポート](https://github.com/mocobeta/janome/pull/33) と [内包辞書ビルドの並列化](https://github.com/mocobeta/janome/pull/35) を行い，[mecab-ipadic-neologd](https://github.com/neologd/mecab-ipadic-neologd) 辞書を内包した janome を実験的にビルドできるようになりました。
