@@ -20,6 +20,7 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 - 解析時は， [mmap](https://docs.python.jp/3/library/mmap.html) を使います。GAE や Heroku など PaaS 環境では動かないかもしれませんが未確認です。
 - ビルドは Python 2 / 3 いずれでも行えますが，Python 3 でビルドしたパッケージは Python 2 では動きません。Python 2 でビルドしたパッケージは Python 3 でも動作します。
 - NEologd 辞書の著作権について，[こちら](https://github.com/neologd/mecab-ipadic-neologd/blob/master/COPYING) を参照してください。
+- `janome` コマンドが動きません。 [#44](https://github.com/mocobeta/janome/issues/44)
 
 ## ビルドに必要な環境
 
