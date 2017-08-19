@@ -56,15 +56,15 @@ $ ./build.sh <path-to-mecab-ipadic-neologd-repo>/build/mecab-ipadic-2.7.0-200708
 
 ### ③ janome のパッケージを作成します。
 
-PyPI 公開の janome と区別するため，setup.py のモジュール名を変更しておくことをおすすめします。
+PyPI 公開の janome と区別するため，setup.py の ~~モジュール名~~ バージョンを変更しておくことをおすすめします。
 
 ```
 $ cd <path-to-janome-repo>
 $ vi setup.py
 ...
 setup(
-    name='Janome-neologd-<neologd-version>',  # name を変更
-    version=version,
+    name='Janome',
+    version=version + '.neologd<neologd-version>',  # version を変更
 ...
 ```
 
@@ -73,7 +73,7 @@ setup スクリプトでパッケージを作成します。少し（5分程度�
 ```
 $ python setup.py sdist
 $ ls dist/
-Janome-neologd-20170717-0.3.4.dev1.tar.gz
+Janome-0.3.4.dev1.neologd20170717.tar.gz
 ```
 
 ## インストール
@@ -81,10 +81,8 @@ Janome-neologd-20170717-0.3.4.dev1.tar.gz
 作成したパッケージを pip でインストールします。インストール時にすべての .py をプリコンパイルすると長い時間がかかってしまうため， `--no-compile` オプションをつけてインストールし， インストールした後に， （mmap 動作時に必要なモジュールのみコンパイルするため、）一度 Tokenizer の初期化を行ってください（下記実行例を参照）。
 
 ```
-$ python3.6 -m venv venv
-$ source venv/bin/activate
-$ pip install <path-to-janome-repo>/dist/Janome-neologd-20170717-0.3.4.dev1.tar.gz --no-compile
-$ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
+(venv)$ pip install Janome-0.3.4.dev1.neologd20170717.tar.gz --no-compile
+(venv)$ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
 ```
 
 ## 解析実行
