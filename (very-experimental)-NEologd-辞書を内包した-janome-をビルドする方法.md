@@ -57,7 +57,9 @@ $ ./libexec/make-mecab-ipadic-neologd.sh
 ```
 $ git clone git@github.com:mocobeta/janome.git
 $ cd janome/ipadic
-$ ./build.sh <path-to-mecab-ipadic-neologd-repo>/build/mecab-ipadic-2.7.0-20070801-neologd-<YYYYMMDD> utf8
+$ ./build.sh \
+  <path-to-neologd-repo>/build/mecab-ipadic-2.7.0-20070801-neologd-<YYYYMMDD> \ 
+  utf8
 ```
 
 ### ③ janome のパッケージを作成します。
