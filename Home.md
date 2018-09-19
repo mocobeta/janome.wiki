@@ -30,7 +30,7 @@ Steps to contribute
   $ python -m unittest discover tests/
   ```
 
-4. If all tests are OK, make a pull request.
+4. If all tests are OK, create a pull request.
 
 If you have any questions, please post comments to Gitter room (below). Thanks!
 
