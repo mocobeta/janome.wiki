@@ -10,7 +10,9 @@ Steps to contribute
 
 1. Fork janome repository and checkout it.
 
-2. Build & validate the built-in dictionary
+2. (Optional) Build & validate the built-in dictionary
+
+  If you do not modify dictionary building scripts, you can skip this step and just use `sysdic.zip` which is included in the repository.
 
   Download mecab-ipadic from here, and extract to janome/ipadic directory.
   http://sourceforge.net/projects/mecab/files/mecab-ipadic/2.7.0-20070801/
