@@ -32,7 +32,7 @@ Steps to contribute
   $ python -m unittest discover tests/
   ```
 
-4. If all tests are OK, create a pull request.
+4. Confirm that the branch passes all tests and create a pull request.
 
 If you have any questions, please post comments to Gitter room (below). Thanks!
 
