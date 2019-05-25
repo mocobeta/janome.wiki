@@ -72,7 +72,7 @@ $ vi setup.py
 ...
 setup(
     name='Janome',
-    version=version + '.neologd<neologd-version>',  # version を変更
+    version=JANOME_VERSION + '.neologd<neologd-version>',  # version を変更
 ...
 ```
 
@@ -89,11 +89,19 @@ Janome-0.3.4.dev1.neologd20170717.tar.gz
 作成したパッケージを pip でインストールします。インストール時にすべての .py をプリコンパイルすると長い時間がかかってしまうため， `--no-compile` オプションをつけてインストールし， インストールした後に， （mmap 動作時に必要なモジュールのみコンパイルするため、）一度 Tokenizer の初期化を行ってください（下記実行例を参照）。
 
 ```
-(venv)$ pip install Janome-0.3.4.dev1.neologd20170717.tar.gz --no-compile
+(venv)$ pip install Janome-0.3.4.neologd20170717.tar.gz --no-compile
 (venv)$ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
 ```
 
-## 解析実行
+## 解析実行: コマンドライン (Janome CLI) から試す
+
+`-m` （または `-mmap`） オプションをつけてください。
+
+```
+$ echo "渋谷ヒカリエは、東京都渋谷区の渋谷駅東口に位置する東急文化会館跡地に建設された複合商業施設 。東急百貨店や飲食店、事務所のほか、ミュージカル劇場「東急シアターオーブ」などが入居し ている。" | janome -m
+```
+
+## 解析実行: Janome API を使う
 
 ### Tokenizer 初期化
 
