@@ -8,16 +8,16 @@ http://mocobeta.github.io/janome/ (Japanese)
 
 Steps to contribute
 
-1. Fork janome repository and checkout it.
+1. Fork this repository and checkout it.
 
-2. Set up virtualenv for development
+2. Set up virtualenv for development.
 
   ```
   $ python -m venv .venv
   $ pip install -r requirements-dev.txt
   ```
 
-3. (Optional) Build & validate the built-in dictionary
+3. (Optional) Build and validate the built-in dictionary.
 
   If you do not modify dictionary building scripts, you can skip this step and just use `sysdic.zip` which is included in the repository.
 
@@ -32,7 +32,7 @@ Steps to contribute
   $ ./validate.sh mecab-ipadic-2.7.0-20070801
   ```
 
-4. Fix codes, run tests and linter
+4. Fix codes, run tests and linters.
 
   ```
   $ cd janome  // change directory to janome root
@@ -41,7 +41,7 @@ Steps to contribute
   $ python -m mypy janome/analyzer.py janome/charfilter.py janome/tokenfilter.py janome/tokenizer.py
   ```
 
-4. Confirm that the branch passes all tests and create a pull request.
+5. Once the branch passes all tests :100: , create a pull request :)
 
 If you have any questions, please post comments to Gitter room (below). Thanks!
 
