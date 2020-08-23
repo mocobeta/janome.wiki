@@ -29,7 +29,7 @@ NEologd のデータサイズや更新頻度を考慮すると，ビルド済み
 
 ## ビルドしたパッケージのインストール・動作要件
 
-- Python 2.7 または Python 3.3 以上が必要です。
+- サポートする Python バージョンは PyPI 配付版と同じです。
 - mmap が使える必要があります。
 - インストール・動作には最低，2GB 以上の RAM が必要です。
 
@@ -55,7 +55,17 @@ $ ./libexec/make-mecab-ipadic-neologd.sh
 ワーカープロセスごとに約 2GB 程度のメモリを消費するので，メモリ使用量に注意してください！ 4 ワーカープロセス なら 2 x 4 = 8GB 必要です。
 
 ```
+#
+# 環境構築
+#
 $ git clone git@github.com:mocobeta/janome.git
+$ cd janome
+$ python -m venv .venv &&k source .venv/bin/activate
+$ python setup.py develop
+
+#
+# 辞書ビルド
+#
 $ cd janome/ipadic
 $ ./build.sh \
   <path-to-neologd-repo>/build/mecab-ipadic-2.7.0-20070801-neologd-<YYYYMMDD> \ 
