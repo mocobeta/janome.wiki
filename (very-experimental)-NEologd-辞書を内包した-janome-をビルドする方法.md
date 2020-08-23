@@ -96,7 +96,7 @@ Janome-0.4.0.neologd20200813.tar.gz
 
 ```
 (venv)$ pip install dist/Janome-0.4.0.neologd20200813.tar.gz --no-compile
-(venv)$ python -c "from janome.tokenizer import Tokenizer; t = Tokenizer(); t.tokenize('渋谷ヒカリエは、東京都渋谷区の渋谷駅東口に位置する東急文化会館跡地に建設された複合商業施設 ')"
+(venv)$ python -c "from janome.tokenizer import Tokenizer; t = Tokenizer(); t.tokenize('インストール完了！')"
 ```
 
 ## 解析実行: コマンドライン (Janome CLI) から試す
