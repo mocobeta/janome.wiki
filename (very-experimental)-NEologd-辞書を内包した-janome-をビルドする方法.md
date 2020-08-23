@@ -87,7 +87,7 @@ setup スクリプトでパッケージを作成します。少し（5分程度�
 ```
 $ python setup.py sdist
 $ ls dist/
-Janome-0.3.4.dev1.neologd20170717.tar.gz
+Janome-0.4.0.neologd20200813.tar.gz
 ```
 
 ## インストール
