@@ -32,13 +32,12 @@ Steps to contribute
   $ ./validate.sh mecab-ipadic-2.7.0-20070801
   ```
 
-4. Fix codes, run tests and linters.
+4. Fix codes, run tests and linter.
 
   ```
   $ cd janome  // change directory to janome root
   $ python -m unittest discover tests/
   $ python -m flake8 janome/
-  $ python -m mypy janome/analyzer.py janome/charfilter.py janome/tokenfilter.py janome/tokenizer.py
   ```
 
 5. Once the branch passes all tests :100: , create a pull request :)
