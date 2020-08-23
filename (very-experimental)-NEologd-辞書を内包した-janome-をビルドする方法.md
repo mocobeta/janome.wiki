@@ -147,4 +147,4 @@ NEologd 開発者の @overlast さんに感謝いたします。
 
 ## 何か困ったら
 
-[Gitter room](https://gitter.im/janome-python/ja) または [Twitter](https://twitter.com/moco_beta) でぜひ気軽に声をかけてください。すぐに解決できるかはわからないですが，なるべく必ず反応します！
+[Gitter room](https://gitter.im/janome-python/ja) または [Twitter](https://twitter.com/moco_beta) で声をかけてください。
