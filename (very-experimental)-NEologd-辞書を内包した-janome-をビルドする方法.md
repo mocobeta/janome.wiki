@@ -74,16 +74,12 @@ $ ./build.sh \
 
 ### ③ janome のパッケージを作成します。
 
-PyPI 公開の janome と区別するため，setup.py の ~~モジュール名~~ バージョンを変更しておくことをおすすめします。
+PyPI 公開の janome と区別するため，version.py を変更しておくことをおすすめします。
 
 ```
 $ cd <path-to-janome-repo>
-$ vi setup.py
-...
-setup(
-    name='Janome',
-    version=JANOME_VERSION + '.neologd<neologd-version>',  # version を変更
-...
+$ vi janome/version.py
+JANOME_VERSION = '0.4.0.neologd20200813'
 ```
 
 setup スクリプトでパッケージを作成します。少し（5分程度）時間がかかります。 `dist/` 以下にパッケージができれば成功です。 :raised_hands: 
