@@ -96,7 +96,7 @@ Janome-0.4.0.neologd20200813.tar.gz
 
 ```
 (venv)$ pip install dist/Janome-0.4.0.neologd20200813.tar.gz --no-compile
-(venv)$ python -c "from janome.tokenizer import Tokenizer; t = Tokenizer(); t.tokenize('インストール完了！')"
+(venv)$ python -c "from janome.tokenizer import Tokenizer; t = Tokenizer(); list(t.tokenize('インストール完了！'))"
 ```
 
 ## 解析実行: コマンドライン (Janome CLI) から試す
