@@ -60,7 +60,7 @@ $ ./libexec/make-mecab-ipadic-neologd.sh
 #
 $ git clone git@github.com:mocobeta/janome.git
 $ cd janome
-$ python -m venv .venv &&k source .venv/bin/activate
+$ python -m venv .venv && source .venv/bin/activate
 $ python setup.py develop
 
 #
