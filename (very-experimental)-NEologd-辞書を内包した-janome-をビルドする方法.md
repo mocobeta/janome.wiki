@@ -95,13 +95,11 @@ Janome-0.4.0.neologd20200813.tar.gz
 作成したパッケージを pip でインストールします。インストール時にすべての .py をプリコンパイルすると長い時間がかかってしまうため， `--no-compile` オプションをつけてインストールし， インストールした後に， （mmap 動作時に必要なモジュールのみコンパイルするため、）一度 Tokenizer の初期化を行ってください（下記実行例を参照）。
 
 ```
-(venv)$ pip install Janome-0.3.4.neologd20170717.tar.gz --no-compile
-(venv)$ python -c "from janome.tokenizer import Tokenizer; Tokenizer(mmap=True)"
+(venv)$ pip install dist/Janome-0.4.0.neologd20200813.tar.gz --no-compile
+(venv)$ python -c "from janome.tokenizer import Tokenizer; t = Tokenizer(); t.tokenize('インストール完了')"
 ```
 
 ## 解析実行: コマンドライン (Janome CLI) から試す
-
-`-m` （または `-mmap`） オプションをつけてください。
 
 ```
 (venv)$ echo "改元にともない、退位礼正殿の儀が2019年4月30日に、剣璽等承継の儀が2019年5月1日 に行われる。" | janome -m
