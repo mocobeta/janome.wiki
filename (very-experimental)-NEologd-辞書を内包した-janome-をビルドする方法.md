@@ -18,14 +18,12 @@
 - ビルドした janome パッケージは 200 MB 程度になります。（2017-07-17 の NEologd アップデートでビルドした場合です。NEologd のエントリが増えれば，パッケージサイズは大きくなります。）
 - 解析時は，1 GB ~ メモリを消費します。また， PyPI 公開の janome を使う場合より解析が遅くなります。
 - 解析時は， [mmap](https://docs.python.jp/3/library/mmap.html) を使います。GAE や Heroku など PaaS 環境では動かないかもしれませんが未確認です。
-- ビルドは Python 2 / 3 いずれでも行えますが，Python 3 でビルドしたパッケージは Python 2 では動きません。Python 2 でビルドしたパッケージは Python 3 でも動作します。
 - NEologd 辞書の著作権について，[こちら](https://github.com/neologd/mecab-ipadic-neologd/blob/master/COPYING) を参照してください。
-- `janome` コマンドが動きません。 [#44](https://github.com/mocobeta/janome/issues/44)
 
 ## ビルドに必要な環境
 
 - NEologd 辞書のビルドに必要なソフトウェアについては mecab-ipadic-neologd の要件を参照してください。
-- janome のパッケージングには Python 2.7 または Python 3.3 以上が必要です。
+- janome のパッケージングには Python 3.6 以上が必要です。
 
 ## ビルドしたパッケージのインストール・動作要件
 
