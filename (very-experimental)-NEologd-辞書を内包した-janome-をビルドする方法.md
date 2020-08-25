@@ -126,7 +126,7 @@ mmap mode で実行するため， `-m` オプションをつけてください�
 
 ## 解析実行: Janome API を使う
 
-Tokenizer 初期化時，`mmap=False` オプションは併用できません。このオプションをつけないと， `LoadingDictionaryError` が発生します。
+Tokenizer 初期化時，`mmap=False` オプションは併用できません。
 
 ```
 (venv)$ python
