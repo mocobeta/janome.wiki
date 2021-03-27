@@ -14,7 +14,8 @@ Steps to contribute
 
   ```
   $ python -m venv .venv
-  $ pip install -r requirements-dev.txt
+  $ . .venv/bin/activate
+  (.venv) $ pip install -r requirements-dev.txt
   ```
 
 3. (Optional) Build and validate the built-in dictionary.
@@ -28,8 +29,12 @@ Steps to contribute
   $ cd janome/ipadic
   $ tar xzf mecab-ipadic-2.7.0-20070801.tar.gz
   $ ./build.sh mecab-ipadic-2.7.0-20070801
-  $ rm -rf ../sysdic; unzip sysdic.zip -d ..    // extract the built-in dictionary to janome root
-  $ ./validate.sh mecab-ipadic-2.7.0-20070801
+  $ cd ..
+  $ rm -rf sysdic; unzip ./ipadic/sysdic.zip    // extract the built-in dictionary to janome root
+  $ . .venv/bin/activate
+  (.venv) $ python setup.py develop    // install janome module for development
+  (.venv) $ cd ipadic 
+  (.venv) $ ./validate.sh mecab-ipadic-2.7.0-20070801
   ```
 
 4. Fix codes, run tests and linter.
