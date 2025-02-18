@@ -1,5 +1,1 @@
-## General documentation: 
-
-http://mocobeta.github.io/janome/en/ (English)
-
-http://mocobeta.github.io/janome/ (Japanese)
+Welcome to Janome wiki!
